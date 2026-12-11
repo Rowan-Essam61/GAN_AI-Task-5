@@ -1,0 +1,23 @@
+
+{
+    "P101": {
+        "name": "Laptop",
+        "price": 25000,
+        "category": "Electronics"
+    },
+    "P102": {
+        "name": "Wireless Mouse",
+        "price": 500,
+        "category": "Accessories"
+    },
+    "P103": {
+        "name": "Keyboard",
+        "price": 1200,
+        "category": "Accessories"
+    },
+    "P104": {
+        "name": "Monitor",
+        "price": 6500,
+        "category": "Electronics"
+    }
+}
